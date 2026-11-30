@@ -1,0 +1,94 @@
+// This file is part of www.nand2tetris.org
+// and the book "The Elements of Computing Systems"
+// by Nisan and Schocken, MIT Press.
+// File name: projects/5/Memory.hdl
+/**
+ * The complete address space of the Hack computer's memory,
+ * including RAM and memory-mapped I/O. 
+ * The chip facilitates read and write operations, as follows:
+ *     Read:  out(t) = Memory[address(t)](t)
+ *     Write: if load(t-1) then Memory[address(t-1)](t) = in(t-1)
+ * In words: the chip always outputs the value stored at the memory 
+ * location specified by address. If load=1, the in value is loaded 
+ * into the memory location specified by address. This value becomes 
+ * available through the out output from the next time step onward.
+ * Address space rules:
+ * Only the upper 16K+8K+1 words of the Memory chip are used. 
+ * Access to address>0x6000 is invalid and reads 0. Access to any address
+ * in the range 0x4000-0x5FFF results in accessing the screen memory 
+ * map. Access to address 0x6000 results in accessing the keyboard 
+ * memory map. The behavior in these addresses is described in the Screen
+ * and Keyboard chip specifications given in the lectures and the book.
+ */
+CHIP Memory {
+    IN in[16], load, address[15];
+    OUT out[16];
+
+
+    PARTS:
+
+    // 1. RAM16K write enable
+    Not(in=address[14], out=notA14);
+    And(a=load, b=notA14, out=ramLoad);
+
+    // 2. Screen write enable
+    And(a=address[14], b=load, out=andA14);
+    Not(in=address[13], out=notA13);
+    And(a=andA14, b=notA13, out=screenLoad);
+
+    // 3. Keyboard address detection (0x6000)
+    Or8Way(in=address[0..7], out=orLow);
+
+    Or(a=address[8], b=address[9], out=or89);
+    Or(a=address[10], b=address[11], out=or1011);
+    Or(a=or89, b=or1011, out=or891011);
+    Or(a=or891011, b=address[12], out=orHigh);
+
+    Or(a=orLow, b=orHigh, out=or12);
+    Not(in=or12, out=zeroLow);
+
+    And(a=address[13], b=address[14], out=keyRegion);
+    And(a=keyRegion, b=zeroLow, out=keyboardSelect);
+
+    // 4. Invalid address detection (> 0x6000)
+    And(a=keyRegion, b=or12, out=invalidAddress);
+
+    // 5. Connect memory devices
+    RAM16K(
+        in=in,
+        load=ramLoad,
+        address=address[0..13],
+        out=ramOut
+    );
+
+    Screen(
+        in=in,
+        load=screenLoad,
+        address=address[0..12],
+        out=screenOut
+    );
+
+    Keyboard(out=keyboardOut);
+
+    // 6. Read data selection
+    Mux16(
+        a=ramOut,
+        b=screenOut,
+        sel=address[14],
+        out=ramScreenOut
+    );
+
+    Mux16(
+        a=ramScreenOut,
+        b=keyboardOut,
+        sel=keyboardSelect,
+        out=selectedOut
+    );
+
+    // 7. Invalid addresses return zero
+    Mux16(
+        a=selectedOut,
+        b[0..15]=false,
+        sel=invalidAddress,
+        out=out);
+        }

@@ -24,7 +24,7 @@ This repository contains my solutions and implementations while studying the Nan
 02-Boolean-Arithmetic/     Project 02 – HalfAdder, FullAdder, Add16, Inc16, ALU
 03-Sequential-Logic/       Project 03 – Bit, Register, RAM8 … RAM16K, PC
 04-Machine-Language/       Project 04 – Mult.asm, Fill.asm (+ Fill-penjelasan.txt)
-05-Computer-Architecture/  Project 05
+05-Computer-Architecture/  Project 05 – memory/ (Memory.hdl + tests + docs)
 06-Assembler/              Project 06
 07-VM-Translator-Part1/    Project 07
 08-VM-Translator-Part2/    Project 08
