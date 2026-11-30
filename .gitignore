@@ -1,0 +1,12 @@
+# Nand2Tetris simulator output
+*.out
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
