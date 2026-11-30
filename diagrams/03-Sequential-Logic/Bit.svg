@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 312" width="920" height="312"><style>
+    .bg{fill:#FBFCFE}
+    .frame{fill:none;stroke:#6B4FD8;stroke-width:2;stroke-dasharray:6 5;opacity:.45}
+    .title{font:700 26px 'Segoe UI',Inter,system-ui,sans-serif;fill:#101828}
+    .subt{font:500 13px 'Cascadia Code',Consolas,monospace;fill:#667085}
+    .w{fill:none;stroke:#344054;stroke-linejoin:round;stroke-linecap:round}
+    .fb{stroke:#6B4FD8;stroke-dasharray:7 4}
+    .dot{fill:#344054}
+    .part{fill:#FFFFFF;stroke:#6B4FD8;stroke-width:2}
+    .stack{fill:#F2F4F7;stroke:#6B4FD8;stroke-width:1.5;opacity:.8}
+    .head{fill:#6B4FD8;stroke:none}
+    .builtin.part{stroke:#101828}
+    .head.builtin{fill:#101828}
+    .pt{font:700 14px 'Cascadia Code',Consolas,monospace;fill:#FFFFFF}
+    .pn{font:500 12px 'Cascadia Code',Consolas,monospace;fill:#475467}
+    .pin{fill:#FFFFFF;stroke:#344054;stroke-width:1.5}
+    .io{stroke-width:2}
+    .io.in{fill:#ECFDF3;stroke:#12B76A}
+    .io.out{fill:#FEF3F2;stroke:#F04438}
+    .iot{font:700 13px 'Cascadia Code',Consolas,monospace;fill:#101828}
+    .wl{font:600 11px 'Cascadia Code',Consolas,monospace;fill:#6B4FD8}
+    .fbl{font-size:12px}
+    .sl{font:600 11px 'Cascadia Code',Consolas,monospace;fill:#B54708}
+    .const{fill:#FFFAEB;stroke:#F79009;stroke-width:1.2}
+    .ct{font:700 11px 'Cascadia Code',Consolas,monospace;fill:#B54708}
+    </style><rect class="bg" width="100%" height="100%"/><rect class="frame" x="16" y="78" width="888" height="218" rx="14"/><text x="40" y="44" class="title">Bit</text><text x="40" y="66" class="subt">03-Sequential-Logic · 3 part · IN in, load · OUT out</text><path d="M102.0 124.0 H128.0 V169.0 H214.0" class="w" stroke-width="1.6"/><path d="M102.0 180.0 H140.0 V199.0 H214.0" class="w" stroke-width="1.6"/><path d="M324.0 169.0 H350.0 V169.0 H412.0" class="w" stroke-width="1.6"/><path d="M522.0 169.0 H548.0 V154.0 H622.0" class="w" stroke-width="1.6"/><path d="M732.0 169.0 H758.0 V152.0 H820.0" class="w" stroke-width="1.6"/><path d="M522.0 169.0 H560.0 V254.0 H152.0 V139.0 H214.0" class="w fb" stroke-width="1.6"/><polygon points="42.0,109.0 90.0,109.0 102.0,124.0 90.0,139.0 42.0,139.0" class="io in"/><text x="68.0" y="129.0" class="iot" text-anchor="middle">in</text><polygon points="40.0,165.0 90.0,165.0 102.0,180.0 90.0,195.0 40.0,195.0" class="io in"/><text x="67.0" y="185.0" class="iot" text-anchor="middle">load</text><rect x="214.0" y="90.0" width="110.0" height="124.0" rx="8" class="part"/><rect x="214.0" y="90.0" width="110.0" height="28" rx="8" class="head"/><rect x="214.0" y="110.0" width="110.0" height="8" class="head"/><text x="269.0" y="110.0" class="pt" text-anchor="middle">Mux</text><circle cx="214.0" cy="139.0" r="3" class="pin"/><text x="221.0" y="143.0" class="pn">a</text><circle cx="214.0" cy="169.0" r="3" class="pin"/><text x="221.0" y="173.0" class="pn">b</text><circle cx="214.0" cy="199.0" r="3" class="pin"/><text x="221.0" y="203.0" class="pn">sel</text><circle cx="324.0" cy="169.0" r="3" class="pin"/><text x="317.0" y="173.0" class="pn" text-anchor="end">out</text><rect x="412.0" y="120.0" width="110.0" height="64.0" rx="8" class="part builtin"/><rect x="412.0" y="120.0" width="110.0" height="28" rx="8" class="head builtin"/><rect x="412.0" y="140.0" width="110.0" height="8" class="head builtin"/><text x="467.0" y="140.0" class="pt" text-anchor="middle">DFF</text><circle cx="412.0" cy="169.0" r="3" class="pin"/><text x="419.0" y="173.0" class="pn">in</text><circle cx="522.0" cy="169.0" r="3" class="pin"/><text x="515.0" y="173.0" class="pn" text-anchor="end">out</text><rect x="622.0" y="105.0" width="110.0" height="94.0" rx="8" class="part"/><rect x="622.0" y="105.0" width="110.0" height="28" rx="8" class="head"/><rect x="622.0" y="125.0" width="110.0" height="8" class="head"/><text x="677.0" y="125.0" class="pt" text-anchor="middle">Or</text><circle cx="622.0" cy="154.0" r="3" class="pin"/><text x="629.0" y="158.0" class="pn">a</text><circle cx="622.0" cy="184.0" r="3" class="pin"/><text x="629.0" y="188.0" class="pn">b</text><rect x="566.0" y="174.0" width="48.0" height="20" rx="4" class="const"/><line x1="614.0" y1="184.0" x2="622.0" y2="184.0" class="w" stroke-width="1.6"/><text x="590.0" y="188.0" class="ct" text-anchor="middle">false</text><circle cx="732.0" cy="169.0" r="3" class="pin"/><text x="725.0" y="173.0" class="pn" text-anchor="end">out</text><polygon points="820.0,152.0 832.0,137.0 880.0,137.0 880.0,167.0 832.0,167.0" class="io out"/><text x="854.0" y="157.0" class="iot" text-anchor="middle">out</text><text x="329.0" y="164.0" class="wl">muxOut</text><text x="527.0" y="164.0" class="wl">dffOut</text><text x="356.0" y="249.0" class="wl fbl" text-anchor="middle">dffOut (umpan balik)</text></svg>

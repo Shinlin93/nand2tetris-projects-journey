@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 708 364" width="708" height="364"><style>
+    .bg{fill:#FBFCFE}
+    .frame{fill:none;stroke:#0A84C6;stroke-width:2;stroke-dasharray:6 5;opacity:.45}
+    .title{font:700 26px 'Segoe UI',Inter,system-ui,sans-serif;fill:#101828}
+    .subt{font:500 13px 'Cascadia Code',Consolas,monospace;fill:#667085}
+    .w{fill:none;stroke:#344054;stroke-linejoin:round;stroke-linecap:round}
+    .fb{stroke:#0A84C6;stroke-dasharray:7 4}
+    .dot{fill:#344054}
+    .part{fill:#FFFFFF;stroke:#0A84C6;stroke-width:2}
+    .stack{fill:#F2F4F7;stroke:#0A84C6;stroke-width:1.5;opacity:.8}
+    .head{fill:#0A84C6;stroke:none}
+    .builtin.part{stroke:#101828}
+    .head.builtin{fill:#101828}
+    .pt{font:700 14px 'Cascadia Code',Consolas,monospace;fill:#FFFFFF}
+    .pn{font:500 12px 'Cascadia Code',Consolas,monospace;fill:#475467}
+    .pin{fill:#FFFFFF;stroke:#344054;stroke-width:1.5}
+    .io{stroke-width:2}
+    .io.in{fill:#ECFDF3;stroke:#12B76A}
+    .io.out{fill:#FEF3F2;stroke:#F04438}
+    .iot{font:700 13px 'Cascadia Code',Consolas,monospace;fill:#101828}
+    .wl{font:600 11px 'Cascadia Code',Consolas,monospace;fill:#0A84C6}
+    .fbl{font-size:12px}
+    .sl{font:600 11px 'Cascadia Code',Consolas,monospace;fill:#B54708}
+    .const{fill:#FFFAEB;stroke:#F79009;stroke-width:1.2}
+    .ct{font:700 11px 'Cascadia Code',Consolas,monospace;fill:#B54708}
+    </style><rect class="bg" width="100%" height="100%"/><rect class="frame" x="16" y="78" width="676" height="270" rx="14"/><text x="40" y="44" class="title">Or</text><text x="40" y="66" class="subt">01-Boolean-Logic · 3 part · IN a, b · OUT out</text><path d="M100.0 169.0 H126.0 V139.0 H200.0" class="w" stroke-width="1.6"/><path d="M100.0 169.0 H126.0 V169.0 H200.0" class="w" stroke-width="1.6"/><path d="M100.0 225.0 H138.0 V259.0 H200.0" class="w" stroke-width="1.6"/><path d="M100.0 225.0 H138.0 V289.0 H200.0" class="w" stroke-width="1.6"/><path d="M310.0 154.0 H336.0 V199.0 H410.0" class="w" stroke-width="1.6"/><path d="M310.0 274.0 H348.0 V229.0 H410.0" class="w" stroke-width="1.6"/><path d="M520.0 214.0 H546.0 V197.0 H608.0" class="w" stroke-width="1.6"/><circle cx="126.0" cy="169.0" r="3.2" class="dot"/><circle cx="126.0" cy="169.0" r="3.2" class="dot"/><circle cx="138.0" cy="259.0" r="3.2" class="dot"/><circle cx="138.0" cy="225.0" r="3.2" class="dot"/><polygon points="40.0,154.0 88.0,154.0 100.0,169.0 88.0,184.0 40.0,184.0" class="io in"/><text x="66.0" y="174.0" class="iot" text-anchor="middle">a</text><polygon points="40.0,210.0 88.0,210.0 100.0,225.0 88.0,240.0 40.0,240.0" class="io in"/><text x="66.0" y="230.0" class="iot" text-anchor="middle">b</text><rect x="200.0" y="90.0" width="110.0" height="94.0" rx="8" class="part builtin"/><rect x="200.0" y="90.0" width="110.0" height="28" rx="8" class="head builtin"/><rect x="200.0" y="110.0" width="110.0" height="8" class="head builtin"/><text x="255.0" y="110.0" class="pt" text-anchor="middle">Nand</text><circle cx="200.0" cy="139.0" r="3" class="pin"/><text x="207.0" y="143.0" class="pn">a</text><circle cx="200.0" cy="169.0" r="3" class="pin"/><text x="207.0" y="173.0" class="pn">b</text><circle cx="310.0" cy="154.0" r="3" class="pin"/><text x="303.0" y="158.0" class="pn" text-anchor="end">out</text><rect x="200.0" y="210.0" width="110.0" height="94.0" rx="8" class="part builtin"/><rect x="200.0" y="210.0" width="110.0" height="28" rx="8" class="head builtin"/><rect x="200.0" y="230.0" width="110.0" height="8" class="head builtin"/><text x="255.0" y="230.0" class="pt" text-anchor="middle">Nand</text><circle cx="200.0" cy="259.0" r="3" class="pin"/><text x="207.0" y="263.0" class="pn">a</text><circle cx="200.0" cy="289.0" r="3" class="pin"/><text x="207.0" y="293.0" class="pn">b</text><circle cx="310.0" cy="274.0" r="3" class="pin"/><text x="303.0" y="278.0" class="pn" text-anchor="end">out</text><rect x="410.0" y="150.0" width="110.0" height="94.0" rx="8" class="part builtin"/><rect x="410.0" y="150.0" width="110.0" height="28" rx="8" class="head builtin"/><rect x="410.0" y="170.0" width="110.0" height="8" class="head builtin"/><text x="465.0" y="170.0" class="pt" text-anchor="middle">Nand</text><circle cx="410.0" cy="199.0" r="3" class="pin"/><text x="417.0" y="203.0" class="pn">a</text><circle cx="410.0" cy="229.0" r="3" class="pin"/><text x="417.0" y="233.0" class="pn">b</text><circle cx="520.0" cy="214.0" r="3" class="pin"/><text x="513.0" y="218.0" class="pn" text-anchor="end">out</text><polygon points="608.0,197.0 620.0,182.0 668.0,182.0 668.0,212.0 620.0,212.0" class="io out"/><text x="642.0" y="202.0" class="iot" text-anchor="middle">out</text><text x="315.0" y="149.0" class="wl">w1</text><text x="315.0" y="269.0" class="wl">w2</text></svg>

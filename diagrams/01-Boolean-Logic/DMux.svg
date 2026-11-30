@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 732 346" width="732" height="346"><style>
+    .bg{fill:#FBFCFE}
+    .frame{fill:none;stroke:#0A84C6;stroke-width:2;stroke-dasharray:6 5;opacity:.45}
+    .title{font:700 26px 'Segoe UI',Inter,system-ui,sans-serif;fill:#101828}
+    .subt{font:500 13px 'Cascadia Code',Consolas,monospace;fill:#667085}
+    .w{fill:none;stroke:#344054;stroke-linejoin:round;stroke-linecap:round}
+    .fb{stroke:#0A84C6;stroke-dasharray:7 4}
+    .dot{fill:#344054}
+    .part{fill:#FFFFFF;stroke:#0A84C6;stroke-width:2}
+    .stack{fill:#F2F4F7;stroke:#0A84C6;stroke-width:1.5;opacity:.8}
+    .head{fill:#0A84C6;stroke:none}
+    .builtin.part{stroke:#101828}
+    .head.builtin{fill:#101828}
+    .pt{font:700 14px 'Cascadia Code',Consolas,monospace;fill:#FFFFFF}
+    .pn{font:500 12px 'Cascadia Code',Consolas,monospace;fill:#475467}
+    .pin{fill:#FFFFFF;stroke:#344054;stroke-width:1.5}
+    .io{stroke-width:2}
+    .io.in{fill:#ECFDF3;stroke:#12B76A}
+    .io.out{fill:#FEF3F2;stroke:#F04438}
+    .iot{font:700 13px 'Cascadia Code',Consolas,monospace;fill:#101828}
+    .wl{font:600 11px 'Cascadia Code',Consolas,monospace;fill:#0A84C6}
+    .fbl{font-size:12px}
+    .sl{font:600 11px 'Cascadia Code',Consolas,monospace;fill:#B54708}
+    .const{fill:#FFFAEB;stroke:#F79009;stroke-width:1.2}
+    .ct{font:700 11px 'Cascadia Code',Consolas,monospace;fill:#B54708}
+    </style><rect class="bg" width="100%" height="100%"/><rect class="frame" x="16" y="78" width="700" height="252" rx="14"/><text x="40" y="44" class="title">DMux</text><text x="40" y="66" class="subt">01-Boolean-Logic · 3 part · IN in, sel · OUT a, b</text><path d="M100.0 216.0 H126.0 V151.0 H200.0" class="w" stroke-width="1.6"/><path d="M100.0 160.0 H138.0 V90.0 H200.0" class="w" stroke-width="1.6"/><path d="M310.0 90.0 H336.0 V184.0 H422.0" class="w" stroke-width="1.6"/><path d="M310.0 151.0 H348.0 V214.0 H422.0" class="w" stroke-width="1.6"/><path d="M100.0 160.0 H138.0 V241.0 H200.0" class="w" stroke-width="1.6"/><path d="M100.0 216.0 H126.0 V271.0 H200.0" class="w" stroke-width="1.6"/><path d="M532.0 199.0 H558.0 V160.0 H632.0" class="w" stroke-width="1.6"/><path d="M310.0 256.0 H360.0 V255.0 H422.0" class="w" stroke-width="1.6"/><path d="M532.0 255.0 H570.0 V216.0 H632.0" class="w" stroke-width="1.6"/><circle cx="126.0" cy="216.0" r="3.2" class="dot"/><circle cx="138.0" cy="160.0" r="3.2" class="dot"/><path d="M200.0 90.0 H310.0" class="w" stroke-width="1.6"/><path d="M422.0 255.0 H532.0" class="w" stroke-width="1.6"/><polygon points="40.0,145.0 88.0,145.0 100.0,160.0 88.0,175.0 40.0,175.0" class="io in"/><text x="66.0" y="165.0" class="iot" text-anchor="middle">in</text><polygon points="40.0,201.0 88.0,201.0 100.0,216.0 88.0,231.0 40.0,231.0" class="io in"/><text x="66.0" y="221.0" class="iot" text-anchor="middle">sel</text><rect x="200.0" y="102.0" width="110.0" height="64.0" rx="8" class="part"/><rect x="200.0" y="102.0" width="110.0" height="28" rx="8" class="head"/><rect x="200.0" y="122.0" width="110.0" height="8" class="head"/><text x="255.0" y="122.0" class="pt" text-anchor="middle">Not</text><circle cx="200.0" cy="151.0" r="3" class="pin"/><text x="207.0" y="155.0" class="pn">in</text><circle cx="310.0" cy="151.0" r="3" class="pin"/><text x="303.0" y="155.0" class="pn" text-anchor="end">out</text><rect x="422.0" y="135.0" width="110.0" height="94.0" rx="8" class="part"/><rect x="422.0" y="135.0" width="110.0" height="28" rx="8" class="head"/><rect x="422.0" y="155.0" width="110.0" height="8" class="head"/><text x="477.0" y="155.0" class="pt" text-anchor="middle">And</text><circle cx="422.0" cy="184.0" r="3" class="pin"/><text x="429.0" y="188.0" class="pn">a</text><circle cx="422.0" cy="214.0" r="3" class="pin"/><text x="429.0" y="218.0" class="pn">b</text><circle cx="532.0" cy="199.0" r="3" class="pin"/><text x="525.0" y="203.0" class="pn" text-anchor="end">out</text><rect x="200.0" y="192.0" width="110.0" height="94.0" rx="8" class="part"/><rect x="200.0" y="192.0" width="110.0" height="28" rx="8" class="head"/><rect x="200.0" y="212.0" width="110.0" height="8" class="head"/><text x="255.0" y="212.0" class="pt" text-anchor="middle">And</text><circle cx="200.0" cy="241.0" r="3" class="pin"/><text x="207.0" y="245.0" class="pn">a</text><circle cx="200.0" cy="271.0" r="3" class="pin"/><text x="207.0" y="275.0" class="pn">b</text><circle cx="310.0" cy="256.0" r="3" class="pin"/><text x="303.0" y="260.0" class="pn" text-anchor="end">out</text><polygon points="632.0,160.0 644.0,145.0 692.0,145.0 692.0,175.0 644.0,175.0" class="io out"/><text x="666.0" y="165.0" class="iot" text-anchor="middle">a</text><polygon points="632.0,216.0 644.0,201.0 692.0,201.0 692.0,231.0 644.0,231.0" class="io out"/><text x="666.0" y="221.0" class="iot" text-anchor="middle">b</text><text x="315.0" y="146.0" class="wl">notsel</text></svg>

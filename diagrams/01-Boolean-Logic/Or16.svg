@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 244" width="538" height="244"><style>
+    .bg{fill:#FBFCFE}
+    .frame{fill:none;stroke:#0A84C6;stroke-width:2;stroke-dasharray:6 5;opacity:.45}
+    .title{font:700 26px 'Segoe UI',Inter,system-ui,sans-serif;fill:#101828}
+    .subt{font:500 13px 'Cascadia Code',Consolas,monospace;fill:#667085}
+    .w{fill:none;stroke:#344054;stroke-linejoin:round;stroke-linecap:round}
+    .fb{stroke:#0A84C6;stroke-dasharray:7 4}
+    .dot{fill:#344054}
+    .part{fill:#FFFFFF;stroke:#0A84C6;stroke-width:2}
+    .stack{fill:#F2F4F7;stroke:#0A84C6;stroke-width:1.5;opacity:.8}
+    .head{fill:#0A84C6;stroke:none}
+    .builtin.part{stroke:#101828}
+    .head.builtin{fill:#101828}
+    .pt{font:700 14px 'Cascadia Code',Consolas,monospace;fill:#FFFFFF}
+    .pn{font:500 12px 'Cascadia Code',Consolas,monospace;fill:#475467}
+    .pin{fill:#FFFFFF;stroke:#344054;stroke-width:1.5}
+    .io{stroke-width:2}
+    .io.in{fill:#ECFDF3;stroke:#12B76A}
+    .io.out{fill:#FEF3F2;stroke:#F04438}
+    .iot{font:700 13px 'Cascadia Code',Consolas,monospace;fill:#101828}
+    .wl{font:600 11px 'Cascadia Code',Consolas,monospace;fill:#0A84C6}
+    .fbl{font-size:12px}
+    .sl{font:600 11px 'Cascadia Code',Consolas,monospace;fill:#B54708}
+    .const{fill:#FFFAEB;stroke:#F79009;stroke-width:1.2}
+    .ct{font:700 11px 'Cascadia Code',Consolas,monospace;fill:#B54708}
+    </style><rect class="bg" width="100%" height="100%"/><rect class="frame" x="16" y="78" width="506" height="150" rx="14"/><text x="40" y="44" class="title">Or16</text><text x="40" y="66" class="subt">01-Boolean-Logic · 16 part · IN a[16], b[16] · OUT out[16]</text><path d="M111.0 109.0 H137.0 V139.0 H211.0" class="w" stroke-width="1.6"/><path d="M111.0 165.0 H149.0 V169.0 H211.0" class="w" stroke-width="1.6"/><path d="M321.0 154.0 H347.0 V137.0 H409.0" class="w" stroke-width="1.6"/><polygon points="40.0,94.0 99.0,94.0 111.0,109.0 99.0,124.0 40.0,124.0" class="io in"/><text x="71.5" y="114.0" class="iot" text-anchor="middle">a[16]</text><polygon points="40.0,150.0 99.0,150.0 111.0,165.0 99.0,180.0 40.0,180.0" class="io in"/><text x="71.5" y="170.0" class="iot" text-anchor="middle">b[16]</text><rect x="211.0" y="90.0" width="110.0" height="94.0" rx="8" class="part"/><rect x="216.0" y="85.0" width="110.0" height="94.0" rx="8" class="stack"/><rect x="211.0" y="90.0" width="110.0" height="94.0" rx="8" class="part"/><rect x="211.0" y="90.0" width="110.0" height="28" rx="8" class="head"/><rect x="211.0" y="110.0" width="110.0" height="8" class="head"/><text x="266.0" y="110.0" class="pt" text-anchor="middle">Or ×16</text><circle cx="211.0" cy="139.0" r="3" class="pin"/><text x="218.0" y="143.0" class="pn">a</text><circle cx="211.0" cy="169.0" r="3" class="pin"/><text x="218.0" y="173.0" class="pn">b</text><circle cx="321.0" cy="154.0" r="3" class="pin"/><text x="314.0" y="158.0" class="pn" text-anchor="end">out</text><polygon points="409.0,137.0 421.0,122.0 498.0,122.0 498.0,152.0 421.0,152.0" class="io out"/><text x="457.5" y="142.0" class="iot" text-anchor="middle">out[16]</text></svg>
